@@ -10,3 +10,9 @@ npm-debug.log*
 .env
 .env.*
 *.bak
+
+# 运行时生成的数据、密钥与上传文件
+backend/data/*.json
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/keys/jueseMiyao.json
